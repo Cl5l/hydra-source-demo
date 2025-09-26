@@ -1,0 +1,33 @@
+{
+  "id": "com.lars.onlinefixsource",
+  "name": "OnlineFix Source",
+  "version": "0.1.0",
+  "type": "source",
+  "entry": "index.js",
+  "author": "Lars",
+  "description": "مجرّد مصدر تجريبي يعرض ألعاب/معلومات من مصدر خارجي (مثال). عدّل الدوال في entry لربطه بالموقع اللي تبغاه.",
+  "homepage": "https://example.com",
+  "license": "MIT",
+  "manifestVersion": 1,
+  "compatibility": {
+    "hydraMinVersion": "1.0.0",
+    "hydraMaxVersion": "2.0.0"
+  },
+  "permissions": [
+    "network",
+    "filesystem"
+  ],
+  "categories": [
+    "games",
+    "demo"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "settings": {
+    "supportsSearch": true,
+    "requiresAuth": false
+  }
+}
